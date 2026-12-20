@@ -1,0 +1,6 @@
+.git
+.github
+scheduler.db
+*.db
+tests
+README.md
